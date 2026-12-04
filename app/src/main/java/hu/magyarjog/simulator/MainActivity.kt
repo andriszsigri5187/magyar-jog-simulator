@@ -1,4 +1,4 @@
-package hu.magyarjog.simulator
+0package hu.magyarjog.simulator
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
